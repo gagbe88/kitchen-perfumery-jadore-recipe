@@ -1,7 +1,7 @@
 import os
 
 RECIPE = (
-    "A bright fruity floral for one 30 ml spray bottle, built at a kitchen table with perfume grade accords for each named note. "
+    "A bright fruity floral inspired by J'adore, for one 30 ml spray bottle, built at a kitchen table with perfume grade accords for each named note. "
     "Base: 10 drops musk, 8 drops vanilla, 6 drops cedar, 5 drops blackberry and 20 g perfumer's alcohol, swirl 1 minute. "
     "Heart: 5 drops jasmine, 4 drops lily of the valley, 4 drops tuberose, 3 drops freesia, 3 drops rose, 2 drops orchid, 2 drops plum and 2 drops violet, swirl 1 minute. "
     "Top: 6 drops pear, 5 drops melon, 5 drops peach, 4 drops mandarin, 4 drops magnolia and 3 drops bergamot, swirl 1 minute. "
